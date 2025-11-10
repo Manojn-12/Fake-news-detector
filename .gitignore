@@ -1,0 +1,28 @@
+# Python virtual environment
+venv/
+venv_gpu/
+
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environment and system files
+.env
+.DS_Store
+
+# VSCode / PyCharm settings
+.vscode/
+.idea/
+
+# Model / dataset files
+*.h5
+*.pkl
+*.csv
+*.json
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Log files
+*.log
