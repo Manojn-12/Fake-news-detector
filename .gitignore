@@ -1,31 +1,34 @@
-# venvs
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
 venv/
 venv_gpu/
+.env/
 
-# Python junk
-__pycache__/
-*.py[cod]
-.ipynb_checkpoints/
-
-# BIG files (don’t commit)
+# Data and model files
 data/
 model/
 *.pt
-*.pth
-*.safetensors
-*.h5
-*.bin
 *.pkl
-*.onnx
-*.zip
-*.tar
-*.gz
-*.mp4
-*.webm
-*.wav
-*.png
-*.jpg
-*.jpeg
-*.csv
-*.json
+*.h5
+*.ckpt
+*.safetensors
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Logs and outputs
+logs/
 *.log
+runs/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# VSCode or IDE
+.vscode/
+.idea/
