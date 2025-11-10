@@ -1,28 +1,31 @@
-# Python virtual environment
+# venvs
 venv/
 venv_gpu/
 
-# Byte-compiled / cache files
+# Python junk
 __pycache__/
 *.py[cod]
-*.pyo
-
-# Environment and system files
-.env
-.DS_Store
-
-# VSCode / PyCharm settings
-.vscode/
-.idea/
-
-# Model / dataset files
-*.h5
-*.pkl
-*.csv
-*.json
-
-# Jupyter notebook checkpoints
 .ipynb_checkpoints/
 
-# Log files
+# BIG files (don’t commit)
+data/
+model/
+*.pt
+*.pth
+*.safetensors
+*.h5
+*.bin
+*.pkl
+*.onnx
+*.zip
+*.tar
+*.gz
+*.mp4
+*.webm
+*.wav
+*.png
+*.jpg
+*.jpeg
+*.csv
+*.json
 *.log
